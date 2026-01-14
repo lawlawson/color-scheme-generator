@@ -9,6 +9,24 @@
   </head>
   <body>
     <h1>Color Scheme Generator</h1>
+    <div class="color-list">
+      <label for="base-color">Base Color:</label>
+      <input type="color" id="base-color" name="base-color" value="#0047AB" />
+      <label for="scheme-mode">Scheme Mode:</label>
+      <select id="scheme-mode" name="scheme-mode">
+        <option value="monochrome">Monochrome</option>
+        <option value="monochrome-dark">Monochrome Dark</option>
+        <option value="monochrome-light">Monochrome Light</option>
+        <option value="analogic">Analogic</option>
+        <option value="complement">Complement</option>
+        <option value="analogic-complement">Analogic Complement</option>
+        <option value="triad">Triad</option>
+        <option value="quad">Quad</option>
+      </select>
+      <button id="generate-btn" onclick="generateScheme()">
+        Generate Scheme
+      </button>
+    </div>
     <div id="image-container"></div>
     <script src="script.js"></script>
   </body>
